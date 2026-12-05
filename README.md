@@ -13,6 +13,12 @@ The application allows users to search for movies, explore detailed movie inform
 
 ---
 
+## Live Demo
+
+[Explore Movie Watchlist](https://movie-watchlist-ten-zeta.vercel.app/)
+
+[![Live Demo](https://img.shields.io/badge/Vercel-Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://movie-watchlist-ten-zeta.vercel.app/)
+
 ## Screenshots
 
 ### Movie Search Homepage
