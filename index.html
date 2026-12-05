@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Watchlist</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <h1>Find your film</h1>
+            <a href="watchlist.html">My Watchlist</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Movie Search -->
+        <form id="search-form">
+
+            <input
+                type="search"
+                id="movie-title"
+                placeholder="Search for a movie"
+                aria-label="Movie title"
+                required
+            >
+
+            <button type="submit" id="submitBTN">
+                Search
+            </button>
+
+        </form>
+
+        <!-- Movie Search Results -->
+        <section id="movie-results">
+
+            <div id="movie-container">
+                <!-- Movies will be generated using JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
